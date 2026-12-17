@@ -1,0 +1,4 @@
+# Proveedores que NO aparecen en la busqueda de tarifas (coincidencia por texto, sin importar mayusculas).
+# Uno por linea. Las lineas que empiezan con # se ignoran. Usa --incluir-todos para verlos igual.
+VERASSCOM
+TZERO

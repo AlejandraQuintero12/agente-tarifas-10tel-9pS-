@@ -1,0 +1,58 @@
+# ============================================================
+#  .gitignore — Archivos que NO se suben a GitHub
+#
+#  CRÍTICO: el .env NUNCA debe subirse al repositorio
+#  porque contiene claves de API que son secretas.
+# ============================================================
+
+# Variables de entorno — NUNCA subir al repositorio
+.env
+.env.local
+.env.production
+
+# Entornos virtuales Python
+venv/
+env/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribución y empaquetado
+dist/
+build/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Railway
+.railway/
+
+# ── Datos locales pesados (no subir al repo) ──────────────
+data/02_base_tarifas/dial_peer_*.csv
+data/02_base_tarifas/*.pkl
+data/02_base_tarifas/*_backup_*.parquet
+data/02_base_tarifas/01_entrada/
+data/02_base_tarifas/salida/
+
+# ── Plantilla Sesión 6 (obsoleta) ─────────────────────────
+data/documentos/
+
+# Backups temporales
+*.bak

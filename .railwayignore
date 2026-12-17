@@ -1,0 +1,19 @@
+# Entorno y cache
+.venv/
+__pycache__/
+*.pyc
+.git/
+
+# Datos locales pesados — NO se despliegan
+data/02_base_tarifas/dial_peer_*.csv
+data/02_base_tarifas/*.pkl
+data/02_base_tarifas/*_backup_*.parquet
+data/02_base_tarifas/01_entrada/
+data/02_base_tarifas/salida/
+
+# Plantilla Sesión 6 (ya no se usa)
+data/documentos/
+
+# Se despliega SÍ: base_consulta.parquet, destinos_index.csv,
+# historico_tarifas.csv, proveedores_excluidos.txt,
+# _analisis/routing_plans.csv, Base de conocimiento.xlsx
